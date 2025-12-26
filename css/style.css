@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+ font-family: "Roboto Condensed", sans-serif;
+}
+
+/*----------------------------------------------- top navbar-----------------------------------------------*/
+.black_bg{
+    background-color: black;
+    font-size: 14px;
+}
+.text-center{
+    color: white;
+    font-weight: 500;
+}
+/* -------------------------------------------------nav bar -------------------------------------------------*/
+.navbar{
+    position: absolute;
+    width: 100%;
+    z-index: 10;
+}
+.navbar a{
+    color: white;
+    font-weight: 300;
+    text-transform: uppercase;
+
+}
+#navMenu li{
+    font-size: 16px;
+    letter-spacing: 3px;
+}
+
+
+.social_media a{
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+
+/* -----------------------------------------------Hero Section ---------------------------------------------- */
+
+.hero-section {
+    background-image: url("../img/hero.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+}
+.hero-overlay {
+    background-color: rgba(255, 255, 255, 0.95);
+    max-width: 520px;
+     padding: 50px;
+    border-radius: 12px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+}
+
+.hero-overlay h2 {
+    font-weight: 700;
+    margin-bottom: 15px;
+    font-family: "Playfair Display", serif;            
+}
+
+.hero-overlay p {
+    color: #666;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.btn-custom {
+    background-color: #6b7c5f;
+    color: white;
+    padding: 10px 28px;
+    border-radius: 30px;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: #5a6a50;
+}
+
+
+/*------------------------------------------- about section -------------------------------------------*/
+
+.about-section {
+    padding: 100px 0;
+}
+
+.small-title {
+    color: #b58b65;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.main-title {
+    font-size: 38px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+.about-section p {
+    width: 500px;
+    color: #555;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.image-wrapper {
+    position: relative;
+    min-height: 450px;
+}
+
+.img-main {
+    width: 300px;
+    height: 469px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.img-2 {
+    position: absolute;
+    right: 10px ;
+    top: 50px;
+    width: 234px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+/* responsive */
+
+@media (max-width: 991px) {
+    .image-wrapper {
+        text-align: center;
+    }
+
+    .img-main,
+    .img-overlay {
+        position: static;
+        width: 80%;
+        margin-bottom: 20px;
+    }
+}
+
+/* ------------------------------------------advantages section ----------------------------------------- */
+.advantages-section {
+    padding: 90px 0;
+    text-align: center;
+}
+
+.section-tag {
+    color: #b58960;
+    letter-spacing: 2px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.section-title {
+    font-size: 32px;
+    font-weight: 700;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    color: black;
+    font-family: "Playfair Display", serif;            
+}
+
+.adv-box {
+    padding: 25px 15px;
+    background: transparent;
+}
+
+.icon-circle {
+    width: 60px;
+    height: 50px;
+    background: #e3d6c7;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+}
+
+.adv-box p {
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-top: 60px;
+    color: black;
+}
+
+/* responsive */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 26px;
+    }
+}
+
+
+/* ------------------------------------------our mission section ----------------------------------------- */
+
+.mission-section {
+    padding: 100px 0;
+    background-color: #F6F6F6;
+}
+
+.mission-wrapper {
+    position: relative;
+    padding: 20px;
+}
+
+.img-mission {
+    width: 100%;
+    border-radius: 0 0 0 0 30px ;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.section-subtitle {
+    color: #b0845c;
+    font-size: 14px;
+    letter-spacing: 2px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.section-title {
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #555;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* responsive */
+@media (max-width: 991px) {
+    .mission-section {
+        text-align: center;
+    }
+}
+
+/*--------------------------------------------------- footer ---------------------------------------------------*/
+.footer-section {
+    background-color: #fdeeee;
+    padding: 60px 0 30px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-title {
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.footer-text {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.newsletter-form {
+    display: flex;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 30px;
+    font-size: 14px;
+}
+
+.newsletter-form button {
+    background-color: #b38b59;
+    border: none;
+    color: white;
+    padding: 8px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #b38b59;
+}
+
+.social-icons a {
+    display: inline-block;
+    margin-right: 12px;
+    font-size: 18px;
+    color: #333;
+    text-decoration: none;
+}
+
+.footer-bottom {
+    border-top: 1px solid #e0cfcf;
+    margin-top: 40px;
+    padding-top: 15px;
+    font-size: 13px;
+    color: #555;
+    text-align: center;
+}
